@@ -1,0 +1,2 @@
+import Link from '../components/Link'
+export default function NotFound(){return <section className='mx-auto max-w-4xl px-5 py-40 text-center'><h1 className='text-6xl font-black'>Page Ready</h1><p className='mt-5 text-gray-400'>This route is handled. Use navigation to continue.</p><Link to='/' className='mt-8 inline-block rounded-full bg-gold px-7 py-4 font-black text-black'>Go Home</Link></section>}
